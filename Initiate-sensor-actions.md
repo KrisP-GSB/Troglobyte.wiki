@@ -46,3 +46,5 @@ Consider the above two-sensor example.
   * This result is shifted left to a position equal to the `sens00_X` enum value (note that 0 means no shift, so position 1, and so on)
   * This value (e.g. ...00100) is then bitwise `or` compared with the value of `tmr.action`
   * Overall, this will add a 1 in the correct position, if the sensor is not disabled. 
+
+The `Serial.print` line is used to debug/test the code. 
